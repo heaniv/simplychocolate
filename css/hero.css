@@ -98,8 +98,23 @@
   border-radius: 19px;
   background-color: #fff;
 
+  animation: scroll-down-hint 2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   transition: 300ms ease-out;
   transition-property: background-color;
+}
+@keyframes scroll-down-hint {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-link-circle {
+    animation: none;
+  }
 }
 .hero-link:hover > .hero-link-circle,
 .hero-link:focus > .hero-link-circle {
