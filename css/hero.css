@@ -5,6 +5,12 @@
   border-radius: 30px;
   padding: 380px 40px 40px;
   background-color: rgba(17, 17, 17, 0.4);
+  background-image:
+    linear-gradient(rgba(17, 17, 17, 0.2), rgba(17, 17, 17, 0.8)),
+    url('../images/hero/hero-bg.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 .hero-title {
   max-width: 484px;
@@ -29,6 +35,9 @@
 
   font-weight: 500;
   color: #fff;
+
+  transition: 300ms ease-out;
+  transition-property: color;
 }
 .hero-link:hover,
 .hero-link:focus {
@@ -43,9 +52,21 @@
   height: 38px;
   border-radius: 19px;
   background-color: #fff;
+
+  transition: 300ms ease-out;
+  transition-property: background-color;
 }
-.hero-link:hover > .hero-link-circle {
+.hero-link:hover > .hero-link-circle,
+.hero-link:focus > .hero-link-circle {
   background-color: #fd9222;
 }
 .hero-link-icon {
+  color: #fd9222;
+
+  transition: 300ms ease-out;
+  transition-property: color;
+}
+.hero-link:hover .hero-link-icon,
+.hero-link:focus .hero-link-icon {
+  color: #fff;
 }
